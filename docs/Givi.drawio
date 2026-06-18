@@ -1,0 +1,295 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="Aw9lWbRh0std89X4PyDJ">
+    <mxGraphModel dx="2998" dy="1969" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ifHjKWi1aNYl0nP0Iv3C-4" edge="1" parent="1" source="ifHjKWi1aNYl0nP0Iv3C-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="ifHjKWi1aNYl0nP0Iv3C-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ifHjKWi1aNYl0nP0Iv3C-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="__START__" vertex="1">
+          <mxGeometry height="120" width="120" x="-200" y="-140" as="geometry" />
+        </mxCell>
+        <mxCell id="ifHjKWi1aNYl0nP0Iv3C-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="20eb&lt;div&gt;validate_user_request&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="120" x="290" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-1" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;[20eb] Валидация запроса&lt;/h1&gt;&lt;p&gt;Проверяем, является ли запрос от пользователя валидным для наших потребностей. Считаем валидным вопрос, если он содержит информацию по табельному номеру или ФИО сотрудника, а так же связан с планами на сотрудника или его признаками. Проверяем, что запрос пользователя содержит информацию только по 1-ому конкретному сотрднику.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Использвание LLM:&amp;nbsp;✅&lt;/p&gt;" vertex="1">
+          <mxGeometry height="160" width="360" x="520" y="-50" as="geometry" />
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-2" edge="1" parent="1" source="ifHjKWi1aNYl0nP0Iv3C-3" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;exitX=1;exitY=0;exitDx=0;exitDy=0;" target="qmXCRJvIlbnmZ8DJEBVy-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-120" y="260" as="sourcePoint" />
+            <mxPoint x="-70" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-61" edge="1" parent="1" source="qmXCRJvIlbnmZ8DJEBVy-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="qmXCRJvIlbnmZ8DJEBVy-57">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-950" y="1450" />
+              <mxPoint x="-110" y="1450" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="3341&lt;div&gt;invalid_topic&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="120" x="-1010" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-4" edge="1" parent="1" source="ifHjKWi1aNYl0nP0Iv3C-3" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="qmXCRJvIlbnmZ8DJEBVy-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="-950" y="180" />
+            </Array>
+            <mxPoint x="-340" y="400" as="sourcePoint" />
+            <mxPoint x="-290" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-5" connectable="0" parent="qmXCRJvIlbnmZ8DJEBVy-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;div&gt;Вопрос не по теме.&lt;/div&gt;&lt;div&gt;Проим пользователя изменить тему вопроса.&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1857" y="3" as="geometry">
+            <mxPoint x="-15" y="-23" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-6" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;[3341] Сообщение о некорректной теме вопроса&amp;nbsp;&lt;/h1&gt;&lt;p&gt;Сообщаем пользователю, что агент не способен работать с данным типом вопросов. Приводим примеры вопросов, на которые мы готовы ответить.&lt;/p&gt;&lt;p&gt;Использвание LLM:&amp;nbsp;❌&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="160" width="360" x="-1450" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-7" edge="1" parent="1" source="qmXCRJvIlbnmZ8DJEBVy-3" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0;exitDx=0;exitDy=0;" target="qmXCRJvIlbnmZ8DJEBVy-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-940" y="500" as="sourcePoint" />
+            <mxPoint x="-890" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;div&gt;48d1&lt;/div&gt;&lt;div&gt;find_user_info_from_message&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="120" x="-210" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-12" edge="1" parent="1" source="ifHjKWi1aNYl0nP0Iv3C-3" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="qmXCRJvIlbnmZ8DJEBVy-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="350" y="560" />
+              <mxPoint x="-150" y="560" />
+            </Array>
+            <mxPoint x="180" y="710" as="sourcePoint" />
+            <mxPoint x="230" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-13" connectable="0" parent="qmXCRJvIlbnmZ8DJEBVy-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;div&gt;Сообщение пользователя по теме.&lt;/div&gt;&lt;div&gt;Ищем сотрудника.&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0557" y="3" as="geometry">
+            <mxPoint x="166" y="-113" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-14" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;[48d1] Поиск информации по т.н. и ФИО из запроса пользователя&lt;/h1&gt;&lt;p&gt;LLM анализирует данные пользователя и находит там ФИО или т.н. сотрудника. В распоряжении предоставлена таблица users которая содержит информацию по всем т.н. и сотруднкам, которые работают в нашей системе.&lt;/p&gt;&lt;p&gt;Использвание LLM:&amp;nbsp;✅&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="200" width="380" x="-650" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-15" edge="1" parent="1" source="qmXCRJvIlbnmZ8DJEBVy-14" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="qmXCRJvIlbnmZ8DJEBVy-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-230" y="930" as="sourcePoint" />
+            <mxPoint x="-180" y="880" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-16" edge="1" parent="1" source="qmXCRJvIlbnmZ8DJEBVy-8" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="qmXCRJvIlbnmZ8DJEBVy-18" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="-520" y="720" />
+            </Array>
+            <mxPoint x="-240" y="940" as="sourcePoint" />
+            <mxPoint x="-370" y="1070" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-20" connectable="0" parent="qmXCRJvIlbnmZ8DJEBVy-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;div&gt;Пользователь не найден.&lt;/div&gt;&lt;div&gt;Формируем ответ об осутвии сотрудника в системе.&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.3809" y="2" as="geometry">
+            <mxPoint x="-134" y="88" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-60" edge="1" parent="1" source="qmXCRJvIlbnmZ8DJEBVy-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="qmXCRJvIlbnmZ8DJEBVy-57">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-520" y="1450" />
+              <mxPoint x="-110" y="1450" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-18" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="0d04&lt;div&gt;staff_not_found&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="120" x="-580" y="980" as="geometry" />
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-21" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;[0d04] Сотрудник не был найден&lt;/h1&gt;&lt;p&gt;Формирование ответа с просьбой перепроверить информацию по сотруднику&lt;/p&gt;&lt;p&gt;Использвание LLM:&amp;nbsp;❌&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="160" width="310" x="-930" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-22" edge="1" parent="1" source="qmXCRJvIlbnmZ8DJEBVy-21" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="qmXCRJvIlbnmZ8DJEBVy-18" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-800" y="960" as="sourcePoint" />
+            <mxPoint x="-750" y="910" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-24" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;div&gt;9517&lt;/div&gt;&lt;div&gt;find_staff_data_from_db&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="120" x="240" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-25" edge="1" parent="1" source="qmXCRJvIlbnmZ8DJEBVy-8" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="qmXCRJvIlbnmZ8DJEBVy-24" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="720" />
+            </Array>
+            <mxPoint x="-190" y="1080" as="sourcePoint" />
+            <mxPoint x="-140" y="1030" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-27" connectable="0" parent="qmXCRJvIlbnmZ8DJEBVy-25" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;div&gt;Пользователь найден.&lt;/div&gt;&lt;div&gt;Ищем необходимую информацю в источниках.&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.2907" y="-4" as="geometry">
+            <mxPoint x="65" y="56" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-29" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="2f63&lt;div&gt;LLM&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="120" x="240" y="1090" as="geometry" />
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-48" collapsed="1" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Инструменты" vertex="1">
+          <mxGeometry height="30" width="140" x="35" y="1135" as="geometry">
+            <mxRectangle height="730" width="500" x="-1300" y="1630" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-30" parent="qmXCRJvIlbnmZ8DJEBVy-48" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;div&gt;205f&lt;/div&gt;&lt;div&gt;tools&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="40" x="370" y="93" as="geometry" />
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-31" parent="qmXCRJvIlbnmZ8DJEBVy-48" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;div&gt;3da6&lt;/div&gt;&lt;div&gt;tools&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="40" x="370" y="253" as="geometry" />
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-32" parent="qmXCRJvIlbnmZ8DJEBVy-48" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;div&gt;45fb&lt;/div&gt;&lt;div&gt;tools&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="40" x="370" y="413" as="geometry" />
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-37" parent="qmXCRJvIlbnmZ8DJEBVy-48" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;div&gt;579b&lt;/div&gt;&lt;div&gt;tools&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="40" x="370" y="573" as="geometry" />
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-40" parent="qmXCRJvIlbnmZ8DJEBVy-48" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;imageAspect=1;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;[205f-tool] Является ли сотрдник новичком&lt;/h1&gt;&lt;p&gt;Отвечает на вопрос: Является ли сотрудник новичком? Подготовленный заранее SQL, при выполнении которого по т.н. сотрудника можно опредлить является ли он новичком. Бывают 2 типа новичков: 1-ого месяца и 2-ого месяца. В БД данные сотрудники размечены, как 1 и 2 соответсвенно. Если сотрудник не явлеятся новичком, то поле beggining_type будет null.&lt;/p&gt;&lt;p&gt;Источник:&amp;nbsp;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="130" width="238" x="70" y="29" as="geometry" />
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-41" edge="1" parent="qmXCRJvIlbnmZ8DJEBVy-48" source="qmXCRJvIlbnmZ8DJEBVy-40" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="qmXCRJvIlbnmZ8DJEBVy-30" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="160" y="189" as="sourcePoint" />
+            <mxPoint x="210" y="139" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-44" parent="qmXCRJvIlbnmZ8DJEBVy-48" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;[45fb-tool] Является ли сотрудник социально защищенным&lt;/h1&gt;&lt;div&gt;В БД есть несколько полей, которые опредляеют, что сотрудник является социально защищенным&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Источник: staff_properties&lt;/div&gt;&lt;p&gt;Источник:&amp;nbsp;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="171" width="240" x="69" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-45" edge="1" parent="qmXCRJvIlbnmZ8DJEBVy-48" source="qmXCRJvIlbnmZ8DJEBVy-44" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="qmXCRJvIlbnmZ8DJEBVy-32" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="360" y="299" as="sourcePoint" />
+            <mxPoint x="410" y="299" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-47" edge="1" parent="qmXCRJvIlbnmZ8DJEBVy-48" source="qmXCRJvIlbnmZ8DJEBVy-46" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="qmXCRJvIlbnmZ8DJEBVy-37" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="430" y="600" as="sourcePoint" />
+            <mxPoint x="470" y="589" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-46" parent="qmXCRJvIlbnmZ8DJEBVy-48" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;[45fb-tool] Анализ БД&lt;/h1&gt;&lt;div&gt;Полное описание БД, по которому агент может выполнить SQL и постараться вычленить информацию по сотрулнику&lt;/div&gt;&lt;p&gt;Источник: staff_properties&lt;/p&gt;" vertex="1">
+          <mxGeometry height="141" width="230" x="70" y="559" as="geometry" />
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-42" parent="qmXCRJvIlbnmZ8DJEBVy-48" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;[3da6-tool] Имеется ли легкий труд у сотрудника&lt;/h1&gt;&lt;div&gt;Есть зарнее готовый SQL, который опредляет, что у сотрдуника с вот таким т.н. есть легкий труд. В БД это сочетание нескольких полей&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Источник: staff_properties&lt;/div&gt;" vertex="1">
+          <mxGeometry height="178.25" width="260" x="70" y="171.75" as="geometry" />
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-43" edge="1" parent="qmXCRJvIlbnmZ8DJEBVy-48" source="qmXCRJvIlbnmZ8DJEBVy-42" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="qmXCRJvIlbnmZ8DJEBVy-31" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="100" y="469" as="sourcePoint" />
+            <mxPoint x="150" y="419" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-52" edge="1" parent="1" source="qmXCRJvIlbnmZ8DJEBVy-29" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="qmXCRJvIlbnmZ8DJEBVy-24" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-50" y="1100" as="sourcePoint" />
+            <mxPoint y="1050" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-53" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;div&gt;5c08&lt;/div&gt;&lt;div&gt;response_by_staff_to_user&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="120" x="491.68" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-54" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;[5c08] Ответ пользователю по сотруднику&lt;/h1&gt;&lt;p&gt;Формируем ответ пользователю по данным которые скомпилировала LLM. на узле&amp;nbsp;9517. Ответ имеет строгие критерии содержимого, имеет лимит по предложениям и символам.&lt;/p&gt;&lt;p&gt;Использвание LLM:&amp;nbsp;✅&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="200" width="380" x="681.6800000000001" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-55" edge="1" parent="1" source="qmXCRJvIlbnmZ8DJEBVy-53" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="qmXCRJvIlbnmZ8DJEBVy-54" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="741.6800000000001" y="1260" as="sourcePoint" />
+            <mxPoint x="791.6800000000001" y="1210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-56" edge="1" parent="1" source="qmXCRJvIlbnmZ8DJEBVy-24" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="qmXCRJvIlbnmZ8DJEBVy-53" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="552" y="990" />
+            </Array>
+            <mxPoint x="170" y="1270" as="sourcePoint" />
+            <mxPoint x="220" y="1220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-59" connectable="0" parent="qmXCRJvIlbnmZ8DJEBVy-56" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;div&gt;LLM проанализировала данные из таблицы.&lt;/div&gt;&lt;div&gt;Готовим ответ пользователю.&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.3843" y="3" as="geometry">
+            <mxPoint x="69" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-57" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="__END__" vertex="1">
+          <mxGeometry height="120" width="120" x="-169.99999999999994" y="1590" as="geometry" />
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-58" edge="1" parent="1" source="qmXCRJvIlbnmZ8DJEBVy-53" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="qmXCRJvIlbnmZ8DJEBVy-57" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="552" y="1440" />
+              <mxPoint x="-110" y="1450" />
+            </Array>
+            <mxPoint x="681.6800000000001" y="1390" as="sourcePoint" />
+            <mxPoint x="731.6800000000001" y="1340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-62" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;[2f63]&amp;nbsp;LLM&lt;/h1&gt;&lt;div&gt;Агент с ReAct системой из нескольких готовых инструментов.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="125" x="80" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-63" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;[__START__] Агент Givi&lt;/h1&gt;&lt;div&gt;Агент Givi - милый лисенок, который готов помочь с информацией по сотруднику. Расскажет про признаки сотрудника&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="320" x="-580" y="-220" as="geometry" />
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-64" edge="1" parent="1" source="ifHjKWi1aNYl0nP0Iv3C-2" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="qmXCRJvIlbnmZ8DJEBVy-63" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-270" y="50" as="sourcePoint" />
+            <mxPoint x="-220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-66" edge="1" parent="1" source="qmXCRJvIlbnmZ8DJEBVy-48" style="endArrow=classic;startArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="qmXCRJvIlbnmZ8DJEBVy-29" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-170" y="1310" as="sourcePoint" />
+            <mxPoint x="-120" y="1260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-71" edge="1" parent="1" source="qmXCRJvIlbnmZ8DJEBVy-29" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="qmXCRJvIlbnmZ8DJEBVy-62" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="190" y="1120" as="sourcePoint" />
+            <mxPoint x="240" y="1070" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-74" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;div&gt;20eb&lt;/div&gt;&lt;div&gt;error_find_user_data_from_db&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="120" x="-170" y="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-75" edge="1" parent="1" source="qmXCRJvIlbnmZ8DJEBVy-24" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="qmXCRJvIlbnmZ8DJEBVy-74" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="-110" y="990" />
+            </Array>
+            <mxPoint x="-60" y="1050" as="sourcePoint" />
+            <mxPoint x="-10" y="1000" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-76" edge="1" parent="1" source="qmXCRJvIlbnmZ8DJEBVy-74" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="qmXCRJvIlbnmZ8DJEBVy-57" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-120" y="1330" as="sourcePoint" />
+            <mxPoint x="-70" y="1280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-77" connectable="0" parent="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;div&gt;LLM зациклилась и/или упала в ошибку более 5-ти раз.&lt;/div&gt;&lt;div&gt;Сообщаем пользователю об ошибке работы агента.&lt;/div&gt;" vertex="1">
+          <mxGeometry x="70" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-78" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;[23e7] Сообщение об ошибке поиска информации по сотруднику&lt;/h1&gt;&lt;div&gt;Ответ пользователю, что агент не справился с задачей поиска информации.&lt;/div&gt;&lt;div&gt;Просьба повторить вопрос или обратиться к сопровождению.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Использвание LLM: Нет&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="130" x="-350" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="qmXCRJvIlbnmZ8DJEBVy-79" edge="1" parent="1" source="qmXCRJvIlbnmZ8DJEBVy-74" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="qmXCRJvIlbnmZ8DJEBVy-78" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-137" y="1040" as="sourcePoint" />
+            <mxPoint x="-190" y="1012" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
